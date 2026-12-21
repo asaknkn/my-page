@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>読む、付箋にする</title>
+  <style>
+    :root { color-scheme: light; font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif; color: #38382e; background: #f5f3eb; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-width: 1060px; margin: auto; padding: 56px 24px; }
+    header { margin-bottom: 32px; }
+    h1 { font-size: clamp(26px, 5vw, 36px); margin: 0 0 16px; }
+    header p { line-height: 1.9; margin: 0; }
+    code { font-size: .95em; background: #e8e5d9; padding: 2px 6px; border-radius: 4px; }
+    .notes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 24px; }
+    .note { padding: 24px; background: #fff1ac; border-radius: 3px 3px 20px 3px; box-shadow: 2px 5px 12px #39321a14; }
+    .note p { margin: 0; padding: 10px 0; line-height: 1.8; overflow-wrap: anywhere; }
+    .note p + p { border-top: 1px solid #695a3026; }
+    .note strong { margin-right: .6em; }
+    .empty { grid-column: 1 / -1; padding: 36px 24px; border: 2px dashed #c9c5b3; border-radius: 12px; text-align: center; line-height: 1.9; color: #656253; }
+    .empty p { margin: 6px 0; }
+    footer { margin-top: 32px; color: #656253; font-size: 13px; line-height: 1.9; }
+    @media print { body { background: white; } .note { break-inside: avoid; box-shadow: none; border: 1px solid #ccc; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>🐱 読む、付箋にする</h1>
+      <p><code>yomu</code> にPDFを入れて、チャットで「入れた」と教えてください。<br>一つずつ読み、見出し・要点・次にやる事の3行で、ここに並べます。</p>
+    </header>
+    <section class="notes" aria-label="PDFの付箋">
+      <!-- PDFを読んだら、1冊につきarticle.noteを1つ追加する。
+           各articleは「見出し」「要点」「次にやる事」の3つのpで構成する。
+           出典ファイル名と必要なページ番号は各行の中に添える。 -->
+      <div class="empty">
+        <p>まだ付箋はありません。</p>
+        <p>PDFが届くのを、猫と待っています。</p>
+      </div>
+    </section>
+    <footer>PDFは元の場所に残します。このページは外部の画像やサービスを使いません。</footer>
+  </main>
+</body>
+</html>

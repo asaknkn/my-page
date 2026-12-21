@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleExecutable</key><string>schedule-cat</string>
+<key>CFBundleIdentifier</key><string>local.my-page.schedule-cat</string>
+<key>CFBundleName</key><string>予定の猫</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>LSUIElement</key><true/>
+<key>NSCalendarsFullAccessUsageDescription</key><string>次の予定の名前と開始までの分数を猫が表示するため、カレンダーを読みます。予定の追加・変更はしません。</string>
+</dict></plist>

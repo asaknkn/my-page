@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="好きな物と、これから作りたい物を集めた小さな頁。">
+    <title>わたしの頁</title>
+    <style>
+      :root { color-scheme: light; --paper: #f7f3e9; --ink: #303e35; --green: #50694e; --line: #d8ddcf; }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: var(--paper); color: var(--ink); font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif; line-height: 1.9; }
+      main { width: min(760px, 100%); margin: auto; padding: 64px 28px 32px; }
+      .topline { display: flex; justify-content: space-between; align-items: center; color: var(--green); font-size: 12px; letter-spacing: .12em; }
+      .mark { width: 28px; height: 28px; border: 1px solid var(--green); border-radius: 50% 50% 4px 50%; transform: rotate(-25deg); }
+      header { padding: 68px 0 48px; }
+      .eyebrow { margin: 0 0 12px; color: var(--green); font-size: 12px; letter-spacing: .16em; }
+      h1 { margin: 0 0 20px; font-family: "Hiragino Mincho ProN", "Yu Mincho", serif; font-size: clamp(38px, 8vw, 60px); font-weight: 500; letter-spacing: .08em; line-height: 1.5; }
+      header p { margin: 0; font-size: 14px; }
+      section { padding: 32px 0; border-top: 1px solid var(--line); }
+      h2 { margin: 0 0 24px; font-size: 15px; font-weight: 500; letter-spacing: .1em; }
+      ul { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 0; padding: 0; }
+      li { min-height: 154px; padding: 20px; border: 1px solid var(--line); border-radius: 3px; background: #fffdf766; }
+      .number { display: block; margin-bottom: 24px; color: var(--green); font-size: 11px; letter-spacing: .12em; }
+      h3 { margin: 0; font-size: 18px; font-weight: 500; }
+      li p { margin: 4px 0 0; font-size: 12px; color: #626c61; }
+      .wish { margin: 0; font-family: "Hiragino Mincho ProN", "Yu Mincho", serif; font-size: 20px; }
+      footer { padding: 36px 0 0; color: #626c61; font-size: 11px; letter-spacing: .08em; }
+      @media (max-width: 520px) {
+        main { padding: 32px 22px; }
+        header { padding: 48px 0 36px; }
+        ul { grid-template-columns: 1fr; gap: 10px; }
+        li { min-height: auto; padding: 16px 20px; }
+        .number { margin-bottom: 6px; }
+        .wish { font-size: 18px; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="topline"><span>日々のかけら</span><span class="mark" aria-hidden="true"></span></div>
+      <header>
+        <p class="eyebrow">小さな、わたしの場所</p>
+        <h1>わたしの頁</h1>
+        <p>好きな物をならべて、作りたい物をひとつ。<br>ここから、少しずつ。</p>
+      </header>
+      <!-- 好きな物と作りたい物は仮の文章です。自由に書き換えてください。 -->
+      <section aria-labelledby="favorites">
+        <h2 id="favorites">好きな物、三つ。</h2>
+        <ul>
+          <li><span class="number">01</span><h3>ねこ</h3><p>気ままな姿を、のんびり眺める。</p></li>
+          <li><span class="number">02</span><h3>本</h3><p>頁をめくって、知らない世界へ。</p></li>
+          <li><span class="number">03</span><h3>お茶</h3><p>湯気といっしょに、ひと休み。</p></li>
+        </ul>
+      </section>
+      <section aria-labelledby="next">
+        <h2 id="next">今、作りたい物。</h2>
+        <p class="wish">毎日の小さな発見を書きとめる道具。</p>
+      </section>
+      <section aria-labelledby="recent-memos">
+        <h2 id="recent-memos">さいきんの覚え書き</h2>
+        <p>2026-12-21 パーソナルエージェント用のはじめて道具を作った</p>
+      </section>
+      <footer>わたしの頁 — ゆっくり、育てていく。</footer>
+    </main>
+  </body>
+</html>
